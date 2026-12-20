@@ -24,3 +24,23 @@ int main(void)
 
     return 0;
 }
+
+/*
+    goto Statement
+    goto is diccicult to follow and difficult to fix when things go wrong
+    Best to avoid goto statement
+
+    if(dice == 6)
+        goto Waldorf;
+    else
+        goto Jail;                      // Go to the statement labeled Jail
+    
+    Waldorf:
+        comfort = high;
+        ...
+        // Code to prevent falling through to Jail
+    Jail:                             // The label itself. Program control is sent here
+        comfort = low;
+        ...
+
+*/
