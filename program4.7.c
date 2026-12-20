@@ -28,7 +28,7 @@ int main(void)
         else
             printf("Sorry, %d is wrong. My number is %s than that. \n", guess, chosen > guess ? "greater" : "less");
     }
-    printf("\nYou have had tree tries and failed. The number was %d\n", chosen);
+    printf("\nYou have had three tries and failed. The number was %d\n", chosen);
 
     return 0;
 }
