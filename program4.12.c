@@ -39,3 +39,19 @@ int main(void)
     while loop and the for loop test at the beginning of the loop, so if the
     result is false, the body of the loop will never be executed.
 */
+
+/*
+    continue Statement
+    Skip the current iteration and continue with the next.
+
+    enum Day { Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday };
+    for (enum Day day = Monday; day <= Sunday; ++day)
+    {
+        if (day == Wednesday)
+            continue;
+        printf("It's not Wednesday!\n");
+    }
+    enum is an integer type. When day has the value Wednesday, the continue
+    statement will execute, and the rest of the current iteration skipped, 
+    continuing with Thursday.
+*/
