@@ -22,9 +22,11 @@ int main(void)
         while (j < i)
         {
             sum += ++j;
-            printf(" + %u", j);     // 
+            printf(" + %u", j);     // Output +j - on the same line
         }
-
+        printf(" = %lu", sum);
     }
+    printf("\n");
+
     return 0;
 }
