@@ -27,7 +27,7 @@ int main(void)
 /*
     do-while Loop
     The test for whether the loop should continue is at the end of the loop, so
-    the loop statement or statement block alwats executes at least once. The 
+    the loop statement or statement block always executes at least once. The 
     loop will only exit only when the value of expression becomes false.
 
     do
