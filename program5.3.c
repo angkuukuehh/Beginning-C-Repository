@@ -1,4 +1,4 @@
-/* Averaging Ten Grades - Storing the values the easy way */
+/* Program 5.3 Averaging Ten Grades - Storing the values the easy way */
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 
