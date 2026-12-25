@@ -22,7 +22,7 @@ int main(void)
     printf("\n\nA variable of type double occupies %lu bytes.", sizeof(double));
     printf("\nHere are the addresses of some variables of type double:");
     printf("\nThe address of d is: %p The address of e is: %p", &d, &e);
-    printf("\nThe address of f is: %p", &f);
+    printf("\nThe address of f is: %p\n", &f);
 
     return 0;
 }
