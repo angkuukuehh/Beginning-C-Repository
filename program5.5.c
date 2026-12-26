@@ -33,3 +33,15 @@ int main(void)
     %p - format specifier used to print a pointer (memory address), usually in 
          hexadeciaml
 */
+/*
+    Initializing Array
+    To initialize the whole array, there must be one value for each element. 
+    double values[5] = {1.5, 2.5, 3.5, 4.5, 5.5};
+
+    If there are fewer initializing values than elements, the elements without
+    initializing values will be set to 0.
+    double values[5] = {1.5, 2.5, 3.5}
+    
+    Compiler assume the number of elements in the array. In this case, 10.
+    int primes[] = {2, 3, 5, 7, 11, 13, 17, 19, 23, 29};
+*/
