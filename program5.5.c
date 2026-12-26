@@ -40,8 +40,8 @@ int main(void)
 
     If there are fewer initializing values than elements, the elements without
     initializing values will be set to 0.
-    double values[5] = {1.5, 2.5, 3.5}
-    
+    double values[5] = {1.5, 2.5, 3.5};
+
     Compiler assume the number of elements in the array. In this case, 10.
     int primes[] = {2, 3, 5, 7, 11, 13, 17, 19, 23, 29};
 */
