@@ -42,11 +42,10 @@ int main(void)
 */
 /*
     sizeof operator produces a value of type size_t, which is unsigned integer type
-    use %zu to eliminate warning messages    
+    Use %zu to eliminate warning messages during printf()
 
     Finding the Size of an Array
     double values[5] = {1.5, 2.5, 3.5, 4.5, 5.5};
     printf("%zu", sizeof(values));       // entire array
     printf("%zu", sizeof(values[0]));    // first element
-
 */
