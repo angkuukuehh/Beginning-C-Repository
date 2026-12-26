@@ -48,7 +48,7 @@ int main(void)
     size_t size = 0;
     printf("Enter the number of elements you want to store: ");
     scanf("%zd", &size);
-    float values[size];
+    float values[size];             // Error expected here
 
     2D Array
     size_t rows = 0;
@@ -60,7 +60,7 @@ int main(void)
     printf("Enter the number of columns you want to stote: ");
     scanf("%zd", &columns);
 
-    float beans[rows][columns];
+    float beans[rows][columns];     // Error expected here
 
     size_t 
     %zd - z tells the compiler that it applies to size_t
