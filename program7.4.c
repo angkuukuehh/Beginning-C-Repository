@@ -19,6 +19,8 @@ int main(void)
 }
 
 /*
-    Address of the first byte of the array is the same as the first byte of 
+    An array name automatically converts into memory address. Decays to the 
+    starting address of the first element.
+    The address of the first byte of the array is the same as the first byte of 
     the first element of the array.
 */
