@@ -7,8 +7,8 @@ int main(void)
     long num2 = 0L;
     long *pnum = NULL;          // Declaring a pointer variable
     
-    pnum = &num1;
-    *pnum = 2L;
+    pnum = &num1;               // Get address of num1
+    *pnum = 2L;                 // Set num1 to 2c
     ++num2;
 
     num2 += *pnum;  
