@@ -10,7 +10,7 @@ int main(void)
                                     // int *pvalue = NULL; pvalue = &value;
                                     
     printf("Input an integer: ");
-    scanf(" %d", pvalue);
+    scanf(" %d", pvalue);           // pvalue and &value is the same here
     printf("You entered %d.\n", value);
 
     *pvalue = 24;
